@@ -8,8 +8,8 @@ from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import Application, CommandHandler, CallbackQueryHandler, MessageHandler, filters, ContextTypes
 
 # ========== НАСТРОЙКИ ==========
-TOKEN = "ВАШ_ТОКЕН_БОТА"
-ADMIN_ID = 123456789  # Ваш Telegram ID
+TOKEN = "8675720922:AAFauNR5YY_VThTFaJ_m1Qwz-DZyg6MQsos"
+ADMIN_ID = 8237260298  # Ваш Telegram ID
 
 # Включаем логирование
 logging.basicConfig(
